@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Confirm Delete</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5 p-4 bg-white rounded shadow">
+
+    <h3 class="mb-4 text-danger">Are you sure you want to delete this car?</h3>
+
+    <p><strong>Name:</strong> {{ car.name }}</p>
+    <p><strong>Model:</strong> {{ car.car_model }}</p>
+    <p><strong>Plate:</strong> {{ car.plate }}</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <button class="btn btn-danger">Yes, Delete</button>
+        <a href="/" class="btn btn-secondary">Cancel</a>
+    </form>
+
+</div>
+
+</body>
+</html>
